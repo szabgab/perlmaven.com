@@ -13,7 +13,7 @@ show_related: true
 * [Code Maven live with Thailand-friendly events](https://live.code-maven.com/east)
 * [Code Maven Discord](https://discord.gg/scZzvM5B7)
 
-## Description
+## Using Coding Assistants with Perl
 
 The presentation will address the following topics:
 
@@ -29,9 +29,10 @@ Most examples will focus around GLM 5.3 and Perl.
 
 Max is a long-time Perl programmer and contributor. He is co-organizer of the German Perl Workshop and writes Perl code as a long-time hobby. At his dayjob, he combines bank deposits with DLT to create deposit tokens as digital money.
 
-## Links
+## Links and Notes
 
 * [Maximilian Maischein](https://www.linkedin.com/in/maximilian-maischein/) aka [Corion](https://corion.net/)
+* [Maximilian Maischein talks](https://corion.net/talks)
 * [openQA](https://open.qa) - [a public instance is in](https://openqa.opensuse.org)
 * [Underbar podcast](https://underbar.cpan.io/)
 * [FalkorDB Perl client](https://metacpan.org/dist/FalkorDB) developed using LLMs.
@@ -41,14 +42,57 @@ Max is a long-time Perl programmer and contributor. He is co-organizer of the Ge
 * [superpowers of Jesse Vincent](https://github.com/obra/superpowers)
 * [On JSON vs anything else, there's always Token Oriented Notation](https://arxiv.org/abs/2603.03306)
 * [The Synthetic Scars of Randal Schwartz](https://ai.code-maven.com/synthetic-scars-giving-autonomous-ai-agents-the-battle-tested-memory-of-a-senior-engineer)
+* [The lethal Trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/)
+    * Access to Private Data
+    * Exposure to Untrusted content
+    * Ability to Externally Communicate
+* [Pelican riding a bicycle](https://simonwillison.net/tags/pelican-riding-a-bicycle/)
 
+## Prompt
+
+Read our whole conversation, extract every correction I made, every preference
+I stated, anything you'd do differently next time and format it to AGENTS.md
+you'll reload in future sessions. Split this up into per-framework findings
+and general Perl programming findings and other findings.
 
 {% youtube id="kfgVp29w7Zg" file="2026-12-06-Using-LLMs-as-coding-agents-Maximilian-Maischein-aka-Corion.mp4" %}
+
 
 ## Timestamps
 
 * 00:00 Introduction by Gabor Szabo
-* 01:10 Introduction by Maximilian Maischein aka Corion
+* 01:41 Introduction by Maximilian Maischein aka Corion
+* 03:22 Is this talk for me?
+* 03:38 About Max Maischein
+* 06:16 Why?
+* 06:47 What will we see?
+* 07:24 Coding Harness, Coding Assistant
+* 09:30 How can I get a Coding Assistant?
+* 12:15 What about Claw / OpenClaw?
+* 13:19 The lethal Trifecta
+* 19:00 What can they do?
+* 21:06 What tasks can they do? (Size of task. Quality of surrounding code. Quality of the prompt.)
+* 27:35 Q: Don't you feel that now you can have your own custom team (even if that team is just one agent) that is doing Agile (not specifically any framework)
+* 30:15 C: I'm mostly sticking to the agile manifesto, rather than the frameworks, iterations, sprints and other stuff is a lot overhead (and this would be akin to your token budget too)
+* 35:24 LLMs lie (Use TDD)
+* 36:31 LLMs and Perl
+* 37:43 Good Prompts? (superpowers)
+* 40:40 It helps to say, what perl version can be assumed.
+* 43:10 Example
+* 46:47 Improving (Perl) Code Generation
+* 54:06 C: Warnings are in v5. 36 by default.
+* 54:21 C: Recent Perl version bundles disable old "unfeatures" like indirect, multidimensional, bareword filehandles...
+* 54:48 Q: Is JSON better than YAML for testdata? YAML has comments, JSON doesn't.
+* 56:27 C: LLMs understand JSON with comma at end of list and with comments :-)
+* 57:27 Working with the enthusiastic Junior
+* 1:00:12 Social Consequences
+* 1:03:25 Economic long term consequences
+* 1:04:17 Personal long term consequences
+* 1:06:37 Debugging
+* 1:07:34 Optimizing Token Use
+* 1:11:12 C: Token golf - issues
+* 1:12:23 Selfhosting llama.cpp
+* 1:14:27 Thanks, email, link to talks.
 
 
 ## Transcript
