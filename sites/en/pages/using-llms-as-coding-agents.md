@@ -29,6 +29,10 @@ Most examples will focus around GLM 5.3 and Perl.
 
 Max is a long-time Perl programmer and contributor. He is co-organizer of the German Perl Workshop and writes Perl code as a long-time hobby. At his dayjob, he combines bank deposits with DLT to create deposit tokens as digital money.
 
+## Slides
+
+* [Coding assistants with Perl (slides in odp file)](https://corion.net/talks/coding-assistants-with-perl/coding-assistants-with-perl.odp)
+
 ## Links and Notes
 
 * [Maximilian Maischein](https://www.linkedin.com/in/maximilian-maischein/) aka [Corion](https://corion.net/)
